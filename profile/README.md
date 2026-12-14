@@ -40,15 +40,6 @@ Every response stamps `model_version`. The weights, the lexicon snapshot, and th
 
 ---
 
-## Roadmap
-
-| Phase | Scope |
-|---|---|
-| 1 | Conjugation + lexical lookup endpoints · Public launch · Free tier |
-| 2 | Romanian BERT fine-tuning · `/analyze` morphological endpoint |
-| 3 | Grammar checker · CEFR scorer · Pro and Academic tiers |
-| 4 | Enterprise features · On-premise packaging · Custom fine-tuning |
-
 ## What we're looking for right now
 
 **01 — Honest feedback on the endpoint design**
@@ -58,12 +49,12 @@ Does this cover what you actually need? What's missing? What would make you use 
 If you're building something with Romanian text — edtech, content tools, document processing, language learning — we'd like to talk. Early users get priority feature input.
 
 **03 — Academic and institutional connections**
-We're pursuing EU language-technology funding. If you're at a Romanian university or research institution and this is relevant to your work, a conversation — or even a letter of support — makes a meaningful difference.
+If you work on Romanian language resources at a university or research institution, we'd like to hear from you — on tagsets, evaluation, or where an open Romanian NLP API would be useful in your work.
 
 **04 — Anyone who's built adjacent to this problem**
 If you've scraped DEXonline, built a Romanian spell checker, worked with the UD treebank, or tried to fine-tune anything on Romanian text — we'd genuinely like to hear what you learned.
 
 ## License
 
-The core is open source (MIT). Licensing terms for the model weights are still being worked out. The weights themselves are not distributed.
+The core is open source (MIT). Its output is provided under CC BY-SA 4.0, the same licence as the resources it is built on; the [terms](https://api.lexicro.com/terms) explain what that means for you. The weights are not distributed.
 
